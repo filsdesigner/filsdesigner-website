@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FILS DESIGNER | Printing and graphic design in Kigali</title>
+<meta name="description" content="Graphic design, digital and large format printing, T-shirt branding, banners and more in Kigali, Rwanda. Order on WhatsApp.">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#000;--paper:#fff;--blue:#0a53ff;--mist:#eef3ff;--grey:#4b5263}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{font:16px/1.65 Inter,Arial,sans-serif;background:var(--paper);color:var(--ink)}
+h1,h2,h3,.logo{font-family:Sora,Arial,sans-serif;line-height:1.1}
+h1{font-size:clamp(2.6rem,7vw,5.2rem);font-weight:800;letter-spacing:-.03em}
+h2{font-size:clamp(1.8rem,4vw,2.8rem);margin-bottom:28px}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1140px,92%);margin:auto}
+section{padding:84px 0}
+header{position:sticky;top:0;z-index:5;background:var(--ink);color:#fff}
+header .wrap{display:flex;justify-content:space-between;align-items:center;height:68px}
+.logo{font-weight:800;font-size:1.2rem}
+nav{display:flex;gap:26px}
+nav a:hover{color:#7ea6ff}
+#menu{display:none;background:none;border:1px solid #fff;color:#fff;padding:6px 12px;font:inherit}
+.btn{display:inline-block;background:var(--blue);color:#fff;border:2px solid var(--blue);padding:13px 24px;font:600 1rem Inter,Arial,sans-serif;cursor:pointer;transition:transform .2s}
+.btn:hover{transform:translateY(-3px)}
+.btn.line{background:transparent;border-color:#fff}
+.hero{background:var(--ink);color:#fff;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center}
+.hero p{margin:22px 0 30px;color:#c9d0e0;max-width:46ch;font-size:1.15rem}
+.hero .btn{margin:0 10px 10px 0}
+.sheets{position:relative;height:380px}
+.sheets div{position:absolute;width:62%;height:78%;border:1px solid #fff3;animation:drop .9s both}
+.sheets div:nth-child(1){left:4%;top:4%;background:var(--blue);rotate:-9deg}
+.sheets div:nth-child(2){left:18%;top:10%;background:#9dbbff;rotate:3deg;animation-delay:.15s}
+.sheets div:nth-child(3){left:32%;top:16%;background:#fff;color:#000;rotate:-2deg;animation-delay:.3s;padding:28px;font:800 2.2rem/1.1 Sora,Arial}
+@keyframes drop{from{opacity:0;translate:0 -50px}}
+.slogan{background:var(--blue);color:#fff;text-align:center;padding:16px;font:800 1.1rem Sora,Arial}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:22px}
+.pic{position:relative;aspect-ratio:4/3;background:var(--mist);overflow:hidden}
+.pic svg,.pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:scale .4s}
+.card:hover .pic svg,.card:hover .pic img,.shot:hover svg,.shot:hover img{scale:1.06}
+.card{border-bottom:4px solid var(--ink)}
+.card h3{margin:16px 0 6px}
+.card p{color:var(--grey)}
+.card a{display:inline-block;color:var(--blue);font-weight:600;margin:10px 0 16px}
+.dark{background:var(--ink);color:#fff}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+.filters button{background:none;color:#fff;border:1px solid #fff6;padding:8px 16px;cursor:pointer;font:inherit}
+.filters button[aria-pressed=true]{background:var(--blue);border-color:var(--blue)}
+.shot{cursor:pointer;border:0;background:none;color:inherit;font:inherit;text-align:left}
+.shot span{display:block;padding-top:8px}
+dialog{margin:auto;border:0;width:min(800px,94%);padding:12px}
+dialog::backdrop{background:#000d}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+.about li{list-style:none;border-top:1px solid #ccd4e8;padding:14px 0}
+.quotes{background:var(--mist)}
+blockquote{background:#fff;padding:26px;border-left:4px solid var(--blue)}
+blockquote cite{display:block;margin-top:14px;font-style:normal;font-weight:600}
+form{display:grid;gap:12px}
+input,select,textarea{width:100%;padding:13px;border:1px solid #aab3c8;font:inherit;background:#fff;color:#000}
+footer{background:var(--ink);color:#c9d0e0;padding:40px 0;text-align:center}
+.wa{position:fixed;right:18px;bottom:18px;z-index:6;box-shadow:0 6px 20px #0006;border-radius:40px}
+.reveal{opacity:0;transform:translateY(24px);transition:.6s}
+.reveal.in{opacity:1;transform:none}
+:focus-visible{outline:3px solid #6f9bff;outline-offset:2px}
+@media(max-width:800px){
+ .hero .wrap,.two{grid-template-columns:1fr}
+ .grid{grid-template-columns:1fr}
+ .sheets{height:300px}
+ #menu{display:block}
+ nav{display:none;position:absolute;top:68px;left:0;right:0;background:#000;flex-direction:column;padding:20px}
+ nav.open{display:flex}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+
+/* Premium refresh */
+header{background:#000f;border-bottom:3px solid var(--blue)}
+header .wrap{height:76px}
+.logo{display:flex;align-items:center;gap:10px;white-space:nowrap}
+.slot{display:grid;place-items:center;position:relative;width:52px;height:52px;border:2px dashed #7ea6ff;font:600 .65rem Inter,Arial;color:#7ea6ff;overflow:hidden;flex:none}
+.slot img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#000}
+nav{align-items:center}
+nav a:not(.btn){padding:6px 0;border-bottom:2px solid transparent}
+nav a.on{border-color:var(--blue)}
+nav .btn{padding:8px 16px}
+.hero{padding:100px 0;background:#000 linear-gradient(#ffffff0d 1px,transparent 1px) 0 0/48px 48px;position:relative}
+.hero::after{content:"";position:absolute;inset:24px;pointer-events:none;background:linear-gradient(var(--blue),var(--blue)) 0 0/34px 2px,linear-gradient(var(--blue),var(--blue)) 0 0/2px 34px,linear-gradient(var(--blue),var(--blue)) 100% 100%/34px 2px,linear-gradient(var(--blue),var(--blue)) 100% 100%/2px 34px;background-repeat:no-repeat}
+.hero .wrap>*{min-width:0}
+.ticks{display:flex;flex-wrap:wrap;gap:10px 24px;list-style:none;margin-top:24px;color:#fff;font-weight:600}
+.ticks li::before{content:"✓ ";color:#7ea6ff}
+.sheets .slot{width:96px;height:96px;margin-bottom:18px;color:var(--blue);border-color:var(--blue)}
+.sheets .slot img{background:#fff}
+h2::after{content:"";display:block;width:56px;height:5px;background:var(--blue);margin-top:12px}
+.card{border:1px solid #dde3f0;border-bottom:4px solid var(--ink);padding:0 0 2px;transition:border-color .2s,translate .2s}
+.card:hover{border-color:var(--blue);translate:0 -4px}
+.card h3,.card p,.card a{margin-left:18px;margin-right:18px}
+.pic:not(:has(img))::after{content:"Photo placeholder";position:absolute;left:8px;bottom:8px;background:#000c;color:#fff;font-size:.72rem;padding:3px 8px}
+.quotes{text-align:center}
+.quotes h2::after{margin-inline:auto}
+.quotes p{max-width:52ch;margin:0 auto 22px}
+footer .slot{margin:0 auto 14px}
+@media(max-width:900px){
+ #menu{display:block;min-height:44px;cursor:pointer}
+ nav{display:none;position:absolute;top:76px;left:0;right:0;background:#000;flex-direction:column;align-items:stretch;gap:4px;padding:16px 4% 24px;max-height:calc(100vh - 76px);overflow:auto;border-bottom:3px solid var(--blue)}
+ nav.open{display:flex}
+ nav a:not(.btn){padding:12px 0}
+ nav .btn{text-align:center;padding:12px}
+ .hero .wrap,.two{grid-template-columns:1fr}
+}
+@media(max-width:520px){
+ section{padding:56px 0}
+ .hero{padding:60px 0}
+ .hero .btn{display:block;text-align:center;margin-right:0}
+ .wa.btn{display:inline-block;padding:10px 16px}
+ .logo{font-size:1rem}
+}
+/* Official logo: natural proportions and colors, on white */
+.slot.has,.sheets .slot.has{width:auto;height:auto;border:0;background:#fff;padding:4px;overflow:visible}
+.slot.has b{display:none}
+.slot.has img,.sheets .slot.has img{position:static;width:auto;height:auto;max-width:120px;max-height:52px;background:none;object-fit:contain;scale:none}
+.sheets .slot.has img{max-width:150px;max-height:96px}
+footer .slot.has{display:inline-grid;margin-bottom:14px}
+footer .slot.has+p{display:block}
+@media(max-width:520px){.slot.has img{max-width:90px;max-height:44px}}
+/* Wide official logo: white header, natural proportions */
+header{background:#fff;color:#000}
+header .wrap{height:88px}
+nav a:not(.btn):hover{color:var(--blue)}
+header .btn{color:#fff}
+header #menu{color:#000;border-color:#000}
+header .slot.has{padding:0}
+header .slot.has img{max-width:none;max-height:none;height:72px;width:auto}
+.sheets div:nth-child(3){display:grid;place-items:center;padding:14px;rotate:0deg;width:68%;left:30%}
+.sheets .slot.has{margin:0;padding:0;max-width:100%}
+.sheets .slot.has img{max-width:100%;max-height:100%;width:100%;height:auto}
+footer .slot.has{padding:12px}
+footer .slot.has img{max-width:240px;max-height:none;width:100%;height:auto}
+@media(max-width:900px){nav{top:88px;background:#000;color:#fff;max-height:calc(100vh - 88px)}nav a:not(.btn):hover{color:#7ea6ff}}
+@media(max-width:520px){header .slot.has img{max-width:none;max-height:none;height:64px}footer .slot.has img{max-width:220px;max-height:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+ <a href="#home" class="logo"><!-- ===== YOUR OFFICIAL LOGO: save it as images/logo.png ===== -->
+<span class="slot"><b>LOGO</b><img src="images/logo.png" alt="KIGALI Power Art Media Tech. Good Quality Is Our Priority" onload="this.parentNode.classList.add('has')" onerror="this.remove()"></span></a>
+ <button id="menu" aria-expanded="false">Menu</button>
+ <nav><a href="#services">Services</a><a href="#portfolio">Portfolio</a><a href="#about">About</a><a href="#reviews">Feedback</a><a href="#contact">Contact</a><a class="btn" href="#contact">Get a quote</a></nav>
+</div></header>
+
+<main>
+<section class="hero" id="home"><div class="wrap">
+ <div>
+  <h1>Your brand, printed bold.</h1>
+  <p>Design and printing in Kigali, from a single business card to a roadside banner. Send us your idea and we will bring it to paper, fabric or canvas.</p>
+  <a class="btn" data-wa="Hello FILS DESIGNER, I would like to place an order.">Order on WhatsApp</a>
+  <a class="btn line" href="#portfolio">View our work</a>
+  <ul class="ticks"><li>Design and print in one place</li><li>Easy WhatsApp ordering</li><li>Based in Kigali</li></ul>
+ </div>
+ <div class="sheets" aria-hidden="true"><div></div><div></div><div><!-- ===== YOUR OFFICIAL LOGO: save it as images/logo.png ===== -->
+<span class="slot"><b>LOGO</b><img src="images/logo.png" alt="KIGALI Power Art Media Tech. Good Quality Is Our Priority" onload="this.parentNode.classList.add('has')" onerror="this.remove()"></span></div></div>
+</div></section>
+<div class="slogan">GOOD QUALITY IS OUR PRIORITY.</div>
+
+<section id="services"><div class="wrap">
+ <h2>What we print and design</h2>
+ <div class="grid" id="cards"></div>
+</div></section>
+
+<section class="dark" id="portfolio"><div class="wrap">
+ <h2>Portfolio</h2>
+ <div class="filters" id="filters"></div>
+ <div class="grid" id="gallery"></div>
+</div></section>
+<dialog id="box"><div class="pic" id="boxpic"></div><form method="dialog"><button class="btn">Close</button></form></dialog>
+
+<section id="about"><div class="wrap two reveal">
+ <div><h2>About us</h2>
+ <p>FILS DESIGNER is the brand of KIGALI POWER ART MEDIA TECHNOLOGY, a printing and graphic design business in Kigali, Rwanda. We help businesses, schools, churches, event organisers and individuals look their best in print.</p></div>
+ <ul class="about">
+  <li><b>Design and printing together.</b> One place takes your job from idea to finished product.</li>
+  <li><b>Quality first.</b> We check your design with you before we print.</li>
+  <li><b>Easy ordering.</b> Send your files and details on WhatsApp.</li>
+ </ul>
+</div></section>
+
+<section class="quotes" id="reviews"><div class="wrap reveal">
+ <h2>Your feedback</h2>
+ <p>Have we printed or designed something for you? Tell us how it went.</p>
+ <a class="btn" data-wa="Hello FILS DESIGNER, here is my feedback: ">Share feedback on WhatsApp</a>
+</div></section>
+
+<section id="contact"><div class="wrap two">
+ <div><h2>Contact us</h2>
+  <p>Phone / WhatsApp: <a href="tel:+250791324925"><b>+250 791 324 925</b></a></p>
+  <p>Email: <a href="mailto:filsdesign584@gmail.com"><b>filsdesign584@gmail.com</b></a></p>
+  <p>Location: <b>Kigali, Rwanda</b></p>
+ </div>
+ <form id="order">
+  <input name="n" placeholder="Your name" aria-label="Your name" required>
+  <select name="s" id="pick" aria-label="Service" required><option value="">Choose a service</option></select>
+  <input name="q" placeholder="Quantity or size" aria-label="Quantity or size">
+  <textarea name="d" rows="4" placeholder="Tell us what you need" aria-label="Order details"></textarea>
+  <button class="btn">Send order on WhatsApp</button>
+ </form>
+</div></section>
+</main>
+
+<footer><!-- ===== YOUR OFFICIAL LOGO: save it as images/logo.png ===== -->
+<span class="slot"><b>LOGO</b><img src="images/logo.png" alt="KIGALI Power Art Media Tech. Good Quality Is Our Priority" onload="this.parentNode.classList.add('has')" onerror="this.remove()"></span><p>© FILS DESIGNER, <span id="year"></span>, Kigali, Rwanda</p><br><br></footer>
+<a class="btn wa" data-wa="Hello FILS DESIGNER, I have a question.">WhatsApp</a>
+
+<script>
+const $=id=>document.getElementById(id);
+const wa=t=>'https://wa.me/250791324925?text='+encodeURIComponent(t);
+const R=(x,y,w,h,f,r=0)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${f}" rx="${r}"/>`;
+const T=(x,y,t,s=30,f='#fff')=>`<text x="${x}" y="${y}" font-family="Sora,Arial" font-weight="800" font-size="${s}" fill="${f}" text-anchor="middle">${t}</text>`;
+const B='#0a53ff',K='#000',W='#fff';
+// [name, description, photo file name, drawing]
+const S=[
+['Graphic Design','Logos, brand identity and social media artwork.','design',R(60,45,280,200,K,8)+`<circle cx="150" cy="145" r="55" fill="${B}"/>`+R(190,95,100,100,W)],
+['Digital Printing','Sharp, fast prints for documents and marketing.','digital',R(90,120,220,100,K,10)+R(130,50,140,90,W)+R(130,190,140,70,B)],
+['Large Format Printing','Billboards, backdrops and shop signs.','large',R(30,55,340,170,B)+T(200,155,'BIG PRINT',48)+R(60,225,8,50,K)+R(332,225,8,50,K)],
+['T-shirt Branding & Sublimation','Custom shirts for teams, events and companies.','tshirt',`<path d="M140 50L70 90l30 55 30-15v125h140V130l30 15 30-55-70-40q-60 45-120 0z" fill="${K}"/>`+T(200,170,'YOU')],
+['Canvas Printing','Your photos and art, ready to hang.','canvas',R(85,45,230,210,K)+R(100,60,200,180,W)+`<path d="M100 240l70-100 50 65 30-35 50 70z" fill="${B}"/>`],
+['Business Cards','A first impression people keep.','cards',R(70,70,200,115,K,6)+R(140,135,200,115,B,6)+T(240,200,'F.D.')],
+['Posters & Flyers','Promote events, launches and offers.','posters',R(70,50,140,200,B)+T(140,140,'SALE')+R(200,70,140,200,K)+T(270,160,'LIVE')],
+['Banners & Stickers','Roll-up banners, labels and vehicle stickers.','banners',R(90,30,100,230,B)+R(70,260,140,10,K)+`<circle cx="280" cy="160" r="60" fill="${K}"/>`+T(280,170,'NEW')],
+['Lamination & Binding','Protect and finish reports, books and certificates.','binding',R(110,40,190,220,B,6)+R(110,40,35,220,K)+T(225,150,'REPORT',24)]
+];
+const art=([n,,f,d])=>`<svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" role="img" aria-label="${n} illustration">${d}</svg><img src="images/${f}.jpg" alt="${n}" loading="lazy" onerror="this.remove()">`;
+
+$('cards').innerHTML=S.map(s=>`<article class="card reveal"><div class="pic">${art(s)}</div><h3>${s[0]}</h3><p>${s[1]}</p><a data-wa="Hello, I want to order: ${s[0]}">Order this service</a></article>`).join('');
+$('pick').innerHTML+=S.map(s=>`<option>${s[0]}</option>`).join('');
+
+const cats={All:null,Design:['design','cards','posters'],Printing:['digital','large','banners','binding'],Branding:['tshirt','canvas']};
+function show(c){
+ $('gallery').innerHTML=S.filter(s=>!cats[c]||cats[c].includes(s[2])).map(s=>`<button class="shot"><div class="pic">${art(s)}</div><span>${s[0]}</span></button>`).join('');
+ [...$('filters').children].forEach(b=>b.setAttribute('aria-pressed',b.textContent===c));
+}
+$('filters').innerHTML=Object.keys(cats).map(c=>`<button>${c}</button>`).join('');
+$('filters').onclick=e=>e.target.matches('button')&&show(e.target.textContent);
+show('All');
+$('gallery').onclick=e=>{const s=e.target.closest('.shot');if(s){$('boxpic').innerHTML=s.firstChild.innerHTML;$('box').showModal()}};
+
+document.querySelectorAll('[data-wa]').forEach(a=>{a.href=wa(a.dataset.wa);a.target='_blank';a.rel='noopener'});
+$('order').onsubmit=e=>{e.preventDefault();const f=new FormData(e.target);
+ const url=wa(`Hello FILS DESIGNER, I am ${f.get('n')}.\nService: ${f.get('s')}\nQuantity/size: ${f.get('q')}\nDetails: ${f.get('d')}`);
+ if(!window.open(url,'_blank'))location.href=url};
+
+const menu=$('menu'),nav=document.querySelector('nav');
+const setMenu=o=>{nav.classList.toggle('open',o);menu.setAttribute('aria-expanded',o);menu.textContent=o?'Close':'Menu'};
+menu.onclick=()=>setMenu(!nav.classList.contains('open'));
+nav.onclick=e=>e.target.closest('a')&&setMenu(false);
+addEventListener('keydown',e=>e.key==='Escape'&&setMenu(false));
+const spy=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&nav.querySelectorAll('a:not(.btn)').forEach(a=>a.classList.toggle('on',a.hash==='#'+e.target.id))),{rootMargin:'-45% 0px -50%'});
+document.querySelectorAll('main section').forEach(s=>spy.observe(s));
+const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add('in')),{threshold:.1});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+$('year').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
